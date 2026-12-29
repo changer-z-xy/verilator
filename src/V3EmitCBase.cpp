@@ -262,6 +262,7 @@ std::string EmitCBaseVisitorConst::emitSplitTextStmts(TextStmts& stmts, const st
             // Emit statements
             for (size_t j = splitStart; j < splitEnd; ++j) {
                 putns(stmts[j].m_nodep, stmts[j].m_text + "\n");
+                splitSizeInc(stmts[j].m_cost);
             }
             // Close sub-function
             puts("}\n");
